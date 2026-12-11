@@ -91,6 +91,13 @@
             <artifactId>mysql-connector-java</artifactId>
             <scope>runtime</scope>
         </dependency>
+        
+         <!-- JAXB support for Java 21 and legacy Hibernate -->
+        <dependency>
+           <groupId>org.glassfish.jaxb</groupId>
+           <artifactId>jaxb-runtime</artifactId>
+           <version>2.3.8</version>
+        </dependency>
 
         <!-- Tests -->
         <dependency>
@@ -98,6 +105,7 @@
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
+         
 
         <!-- Optional, for bootstrap -->
         <dependency>
